@@ -1,0 +1,15 @@
+{
+  "html_keys": [
+    "global_header_custom",
+    "global_after_body",
+    "global_footer_custom",
+    "global_before_html",
+    "meta_descr",
+    "header_custom",
+    "footer_custom",
+    "html_before",
+    "_customHTML",
+    "_styles"
+  ],
+  "_comment": "Lista delle chiavi che contengono codice HTML da formattare"
+}

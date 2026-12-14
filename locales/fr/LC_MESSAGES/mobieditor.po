@@ -1,0 +1,279 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR ORGANIZATION
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2025-08-05 23:37+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=cp1252\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: pygettext.py 1.5\n"
+"Language: fr\n"
+
+
+#: mobieditor.py:451
+msgid "Select Font"
+msgstr "Sélectionner la police"
+
+#: mobieditor.py:467
+msgid "Font:"
+msgstr "Police :"
+
+#: mobieditor.py:473
+msgid "Size:"
+msgstr "Taille :"
+
+#: mobieditor.py:479
+msgid "Preview:"
+msgstr "Aperçu :"
+
+#: mobieditor.py:482
+msgid ""
+"Sample text\n"
+"{\n"
+"  \"key\": \"value\",\n"
+"  \"number\": 123\n"
+"}"
+msgstr ""
+"Exemple de texte\n"
+"{\n"
+"  \"key\": \"value\",\n"
+"  \"number\": 123\n"
+"}"
+
+#: mobieditor.py:487
+msgid "OK"
+msgstr "OK"
+
+#: mobieditor.py:488
+msgid "Cancel"
+msgstr "Annuler"
+
+#: mobieditor.py:515
+msgid "Invalid font size"
+msgstr "Taille de police invalide"
+
+#: mobieditor.py:515 mobieditor.py:842 mobieditor.py:894
+msgid "Error"
+msgstr "Erreur"
+
+#: mobieditor.py:539
+msgid "Find and Replace"
+msgstr "Rechercher et remplacer"
+
+#: mobieditor.py:547
+msgid "Find:"
+msgstr "Rechercher :"
+
+#: mobieditor.py:552
+msgid "Replace with:"
+msgstr "Remplacer par :"
+
+#: mobieditor.py:559
+msgid "Regex"
+msgstr "Expression régulière"
+
+#: mobieditor.py:560
+msgid "Case sensitive"
+msgstr "Sensible à la casse"
+
+#: mobieditor.py:565
+msgid "Find"
+msgstr "Rechercher"
+
+#: mobieditor.py:566
+msgid "Replace"
+msgstr "Remplacer"
+
+#: mobieditor.py:567 mobieditor.py:663
+msgid "Replace All"
+msgstr "Tout remplacer"
+
+#: mobieditor.py:568
+msgid "Close"
+msgstr "Fermer"
+
+#: mobieditor.py:619 mobieditor.py:631
+msgid "End of document reached"
+msgstr "Fin du document atteinte"
+
+#: mobieditor.py:619 mobieditor.py:631
+msgid "Search"
+msgstr "Rechercher"
+
+#: mobieditor.py:633 mobieditor.py:665
+msgid "Invalid regular expression: {err}"
+msgstr "Expression régulière invalide : {err}"
+
+#: mobieditor.py:633 mobieditor.py:665
+msgid "Regex Error"
+msgstr "Erreur d'expression régulière"
+
+#: mobieditor.py:663
+msgid "Replaced {count} occurrences"
+msgstr "{count} occurrences remplacées"
+
+#: mobieditor.py:675 mobieditor.py:800
+msgid "Mobirise Project Editor"
+msgstr "Éditeur de projet Mobirise"
+
+#: mobieditor.py:708
+msgid "Open"
+msgstr "Ouvrir"
+
+#: mobieditor.py:709 mobieditor.py:746
+msgid "Save"
+msgstr "Enregistrer"
+
+#: mobieditor.py:710 mobieditor.py:747
+msgid "Save As..."
+msgstr "Enregistrer sous..."
+
+#: mobieditor.py:712
+msgid "Find/Replace"
+msgstr "Rechercher/Remplacer"
+
+#: mobieditor.py:732
+msgid "Ready"
+msgstr "Prêt"
+
+#: mobieditor.py:743
+msgid "File"
+msgstr "Fichier"
+
+#: mobieditor.py:744
+msgid "Open..."
+msgstr "Ouvrir..."
+
+#: mobieditor.py:749
+msgid "Exit"
+msgstr "Quitter"
+
+#: mobieditor.py:752
+msgid "View"
+msgstr "Affichage"
+
+#: mobieditor.py:753
+msgid "Font..."
+msgstr "Police..."
+
+#: mobieditor.py:756
+msgid "Syntax Highlighting"
+msgstr "Coloration syntaxique"
+
+#: mobieditor.py:759
+msgid "Edit"
+msgstr "Édition"
+
+#: mobieditor.py:760
+msgid "Undo"
+msgstr "Annuler"
+
+#: mobieditor.py:761
+msgid "Redo"
+msgstr "Rétablir"
+
+#: mobieditor.py:763
+msgid "Cut"
+msgstr "Couper"
+
+#: mobieditor.py:764
+msgid "Copy"
+msgstr "Copier"
+
+#: mobieditor.py:765
+msgid "Paste"
+msgstr "Coller"
+
+#: mobieditor.py:767
+msgid "Find/Replace..."
+msgstr "Rechercher/Remplacer..."
+
+#: mobieditor.py:812 mobieditor.py:863
+msgid "Mobirise files"
+msgstr "Fichiers Mobirise"
+
+#: mobieditor.py:813 mobieditor.py:862
+msgid "JSON files"
+msgstr "Fichiers JSON"
+
+#: mobieditor.py:814 mobieditor.py:864
+msgid "All files"
+msgstr "Tous les fichiers"
+
+#: mobieditor.py:818
+msgid "Open Mobirise/JSON File"
+msgstr "Ouvrir un fichier Mobirise/JSON"
+
+#: mobieditor.py:835
+msgid "File loaded: {name}"
+msgstr "Fichier chargé : {name}"
+
+#: mobieditor.py:842
+msgid ""
+"Cannot open file:\n"
+"{err}"
+msgstr ""
+"Impossible d'ouvrir le fichier :\n"
+"{err}"
+
+#: mobieditor.py:855
+msgid "No file opened"
+msgstr "Aucun fichier ouvert"
+
+#: mobieditor.py:855
+msgid "Warning"
+msgstr "Avertissement"
+
+#: mobieditor.py:868
+msgid "Save file as..."
+msgstr "Enregistrer le fichier sous..."
+
+#: mobieditor.py:888
+msgid "File saved: {name}"
+msgstr "Fichier enregistré : {name}"
+
+#: mobieditor.py:889
+msgid ""
+"File saved as:\n"
+"{filename}"
+msgstr ""
+"Fichier enregistré sous :\n"
+"{filename}"
+
+#: mobieditor.py:889
+msgid "Success"
+msgstr "Succès"
+
+#: mobieditor.py:892
+msgid ""
+"Content is not valid JSON:\n"
+"{err}"
+msgstr ""
+"Le contenu n'est pas un JSON valide :\n"
+"{err}"
+
+#: mobieditor.py:892
+msgid "JSON Error"
+msgstr "Erreur JSON"
+
+#: mobieditor.py:894
+msgid ""
+"Cannot save file:\n"
+"{err}"
+msgstr ""
+"Impossible d'enregistrer le fichier :\n"
+"{err}"
+
+#: mobieditor.py:919
+msgid "Unsaved Changes"
+msgstr "Modifications non enregistrées"
+
+#: mobieditor.py:920
+msgid "The file contains unsaved changes. Do you want to save before continuing?"
+msgstr "Le fichier contient des modifications non enregistrées. Voulez-vous enregistrer avant de continuer ?"
