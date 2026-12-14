@@ -1,0 +1,25 @@
+[SCRIPT] 2025-08-06 14:21:40,263 - DEBUG - [SCRIPT] Detected language from getdefaultlocale: it
+[SCRIPT] 2025-08-06 14:21:40,268 - INFO - [SCRIPT] System language detected: it
+[SCRIPT] 2025-08-06 14:21:40,269 - INFO - [SCRIPT] Locales directory: C:\Dati\workspaces\PythonEclipse\mobiBeauty\locales
+[SCRIPT] 2025-08-06 14:21:40,270 - INFO - [SCRIPT] Translation file found: C:\Dati\workspaces\PythonEclipse\mobiBeauty\locales\it\LC_MESSAGES\mobieditor.mo
+[SCRIPT] 2025-08-06 14:21:40,277 - INFO - [SCRIPT] i18n configured with language: it
+[SCRIPT] 2025-08-06 14:21:40,277 - INFO - [SCRIPT] Application started
+[SCRIPT] 2025-08-06 14:21:44,358 - INFO - [SCRIPT] Find/Replace dialog opened
+[SCRIPT] 2025-08-06 14:21:47,268 - INFO - [SCRIPT] Application closed by user.
+[SCRIPT] 2025-08-06 14:21:47,404 - INFO - [SCRIPT] Application exited
+[SCRIPT] 2025-08-06 14:33:09,872 - DEBUG - [SCRIPT] Detected language from getdefaultlocale: it
+[SCRIPT] 2025-08-06 14:33:09,875 - INFO - [SCRIPT] System language detected: it
+[SCRIPT] 2025-08-06 14:33:09,876 - INFO - [SCRIPT] Locales directory: C:\Dati\workspaces\PythonEclipse\mobiBeauty\locales
+[SCRIPT] 2025-08-06 14:33:09,876 - INFO - [SCRIPT] Translation file found: C:\Dati\workspaces\PythonEclipse\mobiBeauty\locales\it\LC_MESSAGES\mobieditor.mo
+[SCRIPT] 2025-08-06 14:33:09,882 - INFO - [SCRIPT] i18n configured with language: it
+[SCRIPT] 2025-08-06 14:33:09,883 - INFO - [SCRIPT] Application started
+[SCRIPT] 2025-08-06 14:33:12,447 - INFO - [SCRIPT] Application closed by user.
+[SCRIPT] 2025-08-06 14:33:12,611 - INFO - [SCRIPT] Application exited
+[SCRIPT] 2025-08-06 15:42:32,247 - DEBUG - [SCRIPT] Detected language from getdefaultlocale: it
+[SCRIPT] 2025-08-06 15:42:32,251 - INFO - [SCRIPT] System language detected: it
+[SCRIPT] 2025-08-06 15:42:32,251 - INFO - [SCRIPT] Locales directory: C:\Dati\workspaces\PythonEclipse\mobiBeauty\locales
+[SCRIPT] 2025-08-06 15:42:32,251 - INFO - [SCRIPT] Translation file found: C:\Dati\workspaces\PythonEclipse\mobiBeauty\locales\it\LC_MESSAGES\mobieditor.mo
+[SCRIPT] 2025-08-06 15:42:32,258 - INFO - [SCRIPT] i18n configured with language: it
+[SCRIPT] 2025-08-06 15:42:32,258 - INFO - [SCRIPT] Application started
+[SCRIPT] 2025-08-06 15:42:35,179 - INFO - [SCRIPT] Application closed by user.
+[SCRIPT] 2025-08-06 15:42:35,241 - INFO - [SCRIPT] Application exited
